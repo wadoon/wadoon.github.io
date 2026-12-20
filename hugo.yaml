@@ -5,6 +5,8 @@ assetDir: assets/
 
 canonifyurls: true
 
+buildFuture: true
+
 markup:
   goldmark:
     renderer:
