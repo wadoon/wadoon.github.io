@@ -14,7 +14,7 @@
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
     {{ with resources.Get "style.scss" }}
-      {{ $opts := dict "transpiler" "libsass"
+      {{ $opts := dict "transpiler" "dartsass"
                        "outputStyle" "expanded"
                        "targetPath" "style.css" }}
         {{ with . | toCSS $opts }}

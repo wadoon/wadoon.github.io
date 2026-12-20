@@ -1,7 +1,7 @@
 <!-- List citations by keyword -->
 {{- $json_filepath := (.Page.Params.bib) }}
 {{- if fileExists $json_filepath -}}
-{{- $bib := getJSON $json_filepath -}}
+{{- $bib := transform.Unmarshal (readFile $json_filepath) -}}
 
 {{- $keys := (strings.Split .Inner "\n") }}
 {{- $author := (.Get "author") }}
