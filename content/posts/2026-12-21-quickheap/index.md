@@ -4,8 +4,6 @@ date: 2026-12-21
 tags: [formal verification, KeY, JML, Java, priority queues]
 ---
 
-# Proving a QuickHeap correct: 232 proofs, two broken pipelines and a hash code
-
 A priority queue is about as ordinary as a data structure gets. You `push` numbers in and `pop`
 out the smallest. It is also exactly the kind of code where an off-by-one in the partitioning
 loop stays hidden for years, until one unlucky input sequence shows it. So we set out to prove,
